@@ -1,3 +1,5 @@
+// Entry for "The Excuse You Blurt Out After Wiping Production":
+// writes one line (gate: UTF-8, 1-140 chars) to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line = [
